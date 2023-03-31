@@ -74,3 +74,19 @@ Use defaults and click "**Finish**" (16):
 It will take a while to import the project and load all of it's dependencies. You can find the project on the left side of Eclipse inside the "**Package Explorer**":
 
 ![2023-03-31 14_03_12-eclipse-workspace - Eclipse IDE](https://user-images.githubusercontent.com/18106134/229115139-9086f231-87d5-48cd-9948-5cb63a9e45ef.png)
+
+# View Git Staging
+
+**Git Staging** can be used to see differences between local and downloaded files. Changes can be committed to Git repository if permissions are sufficient.
+
+Click **Window > Show View > Other...**
+
+![10](https://user-images.githubusercontent.com/18106134/229237455-968dcab9-b091-419e-a664-faf09933fe28.png)
+
+Choose **Git > Git Staging** and click **Open**
+
+![11](https://user-images.githubusercontent.com/18106134/229237482-f9b75e6d-ee3a-4adc-b09e-1530d9dcc6c7.png)
+
+**Git Staging** is at the bottom of the IDE
+
+![12](https://user-images.githubusercontent.com/18106134/229237507-4cc13ba4-cbb5-4615-9e81-ab229f968276.png)
