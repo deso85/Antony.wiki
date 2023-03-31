@@ -35,7 +35,7 @@ _If you update Eclipse in the future you can get a warning that the workspace is
 
 # Import the project
 
-To import the project click on "**Import projects...**" or via **File > Import...** (1):
+To import the project click on "**Import projects...**" (1) or via **File > Import...**:
 
 ![1](https://user-images.githubusercontent.com/18106134/229106821-6be5d666-fa4d-4705-b720-a353550ca32b.png)
 
