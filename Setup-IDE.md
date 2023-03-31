@@ -5,6 +5,7 @@ Antony is written in [Java](https://en.wikipedia.org/wiki/Java_(programming_lang
 
 On most of my systems I run Microsoft Windows as my main OS. Because of that there will be parts in this guide which have to be done different on other OSs.
 
+
 # Download and install Eclipse
 Eclipse can be downloaded [here](https://www.eclipse.org/downloads/).
 
@@ -19,3 +20,57 @@ After that you can use the default settings or change them if needed and click o
 When installation is finished you can close the installer by clicking the "**x**" in the top right corner or launch Eclipse (and close the installer) by clicking "**LAUNCH**":
 
 ![2023-03-31 12_47_56-Eclipse Installer](https://user-images.githubusercontent.com/18106134/229100951-dad3f6ec-ccb0-49a5-8f9a-c7ec0b47732b.png)
+
+# First start of Eclipse
+When starting Eclipse you will be asked where your workspace is located. You can use the default or change it if you want to. You will be asked on every start of Eclipse if you don't tick the checkbox to not get asked again:
+
+![2023-03-31 13_06_23-Eclipse IDE Launcher](https://user-images.githubusercontent.com/18106134/229104324-8cd118dd-aac2-4eef-8984-083c5933a2e5.png)
+
+The IDE will look empty like this after a fresh installation:
+
+![clean_eclipse_install](https://user-images.githubusercontent.com/18106134/229105098-ddeb5e74-6f71-49d4-8d09-46899062c6b5.png)
+
+_If you update Eclipse in the future you can get a warning that the workspace is used with a different version of eclipse. I had never an issue with the option to update the workspace._
+
+
+# Import the project
+
+To import the project click on "**Import projects...**" or via **File > Import...** (1):
+
+![1](https://user-images.githubusercontent.com/18106134/229106821-6be5d666-fa4d-4705-b720-a353550ca32b.png)
+
+Choose "**Git > Projects from Git (with smart import)**" (2) and click on "**Next**" (3):
+
+![2](https://user-images.githubusercontent.com/18106134/229110590-b7c45294-3239-40f4-bd8f-a6d3d3a53f35.png)
+
+"**Clone URI**" (4) and click "**Next**" (5):
+
+![3](https://user-images.githubusercontent.com/18106134/229110896-e4d21bba-8214-4d55-b9cf-7e2ac192b1e7.png)
+
+Copy `https://github.com/deso85/Antony` into **URI** (6), provide your credentials (7), tick "**Store in Secure Store**" if wanted and click "**Next**" (8):
+
+![4](https://user-images.githubusercontent.com/18106134/229111477-0bfde432-2578-4025-ac7c-16f6be180dbd.png)
+
+Choose "**Fetch all tags and their commits**" (9) and click "**Next**" (10):
+
+![5](https://user-images.githubusercontent.com/18106134/229112049-70bf514e-effd-456a-8131-a97297ae706f.png)
+
+Change settings if wanted. I go with the default settings and click "**Next**" (11):
+
+![6](https://user-images.githubusercontent.com/18106134/229112708-f42a39c1-4a01-47a9-b788-dc63e47f21fe.png)
+
+If you wanted to store your credentials you will be asked for a master password. After that you will be asked if you want to set password hints in case you forget the password. I choose "**Yes**" (12):
+
+![7](https://user-images.githubusercontent.com/18106134/229113789-2702128d-2d45-446e-bfc0-18d6502f3dcf.png)
+
+Provide questions and answers which (in best case) only you know (13) + (14). _Something like "Who was your best friend in school?"_. Click "**OK**" (15):
+
+![8](https://user-images.githubusercontent.com/18106134/229114428-3b1f42cc-c9c9-45eb-9946-2771e58c44ad.png)
+
+Use defaults and click "**Finish**" (16):
+
+![9](https://user-images.githubusercontent.com/18106134/229114604-a7266092-8303-4b2f-b883-f265f6566358.png)
+
+It will take a while to import the project and load all of it's dependencies. You can find the project on the left side of Eclipse inside the "**Package Explorer**":
+
+![2023-03-31 14_03_12-eclipse-workspace - Eclipse IDE](https://user-images.githubusercontent.com/18106134/229115139-9086f231-87d5-48cd-9948-5cb63a9e45ef.png)
