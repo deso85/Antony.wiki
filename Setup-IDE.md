@@ -90,3 +90,17 @@ Choose **Git > Git Staging** and click **Open**
 **Git Staging** is at the bottom of the IDE
 
 ![12](https://user-images.githubusercontent.com/18106134/229237507-4cc13ba4-cbb5-4615-9e81-ab229f968276.png)
+
+# Antony Properties
+
+Antony needs a properties file to work. Copy **Antony/src/main/resources/antony.properties.tpl** to **Antony/src/main/resources/antony.properties**
+
+![13](https://user-images.githubusercontent.com/18106134/229239029-7da851d9-fa95-43df-a7e5-879a3ddc6d03.png)
+
+All parameters can be changed but **bot.token** has to be changed. After registering a bot at discord you will get a token and you can always regenerate it. Antony uses this token to login into discord. The **flatfile.path** must be changed if you don't use the bot on Microsoft Windows.
+
+![14](https://user-images.githubusercontent.com/18106134/229240564-f064a2d7-66f9-419a-af51-8ee747296311.png)
+
+If you want to change parameters without compiling the bot you can copy the file to your local disc and start the bot with the parameter `-config`. Simply restart the bot after changing parameters. Be aware that parameters which are inside the compiled file will be overridden by this method.
+
+_Example: `java -jar Antony.jar -config=C:\antony.properties`_
