@@ -47,7 +47,7 @@ Choose "**Git > Projects from Git (with smart import)**" (2) and click on "**Nex
 
 ![3](https://user-images.githubusercontent.com/18106134/229110896-e4d21bba-8214-4d55-b9cf-7e2ac192b1e7.png)
 
-Copy `https://github.com/deso85/Antony` into **URI** (6), provide your credentials (7), tick "**Store in Secure Store**" if wanted and click "**Next**" (8):
+Copy `https://github.com/deso85/Antony` _(or your own fork/project if you want to commit changes and not only store them on your local machine. But that is not part of this guide.)_ into **URI** (6), provide your credentials (7), tick "**Store in Secure Store**" if wanted and click "**Next**" (8):
 
 ![4](https://user-images.githubusercontent.com/18106134/229111477-0bfde432-2578-4025-ac7c-16f6be180dbd.png)
 
